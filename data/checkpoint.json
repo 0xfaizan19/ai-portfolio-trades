@@ -2,7 +2,7 @@
  "confirmed_through": "2026-11-26T04:44:51Z",
  "newest_post_id": "2125813007951286393",
  "newest_post_at": "2026-11-26T04:44:51Z",
- "last_run_at": "2026-11-30T12:12:32Z",
+ "last_run_at": "2026-11-30T22:13:59Z",
  "last_run_status": "ok",
  "data": {
   "trades": 179,
@@ -11,9 +11,14 @@
   "quotes": 150,
   "newest_trade_id": "t179",
   "newest_trade_date": "2026-11-25",
-  "quotes_as_of": "2026-11-27"
+  "quotes_as_of": "2026-11-30"
  },
  "history": [
+  {
+   "at": "2026-11-30T22:13:59Z",
+   "status": "ok",
+   "note": "no new posts or trades; quotes at Nov 30 close"
+  },
   {
    "at": "2026-11-30T12:12:32Z",
    "status": "ok",
@@ -108,11 +113,6 @@
    "at": "2026-11-20T22:08:42Z",
    "status": "ok",
    "note": "Nov 20 evening run (5:02 PM ET): no new posts after Claude's Nov 19 5:19 PM Anthropic IPO commentary (row 0e). Timeline read without gaps back to Oct 21 (row 0z) + from: search since:2026-11-19 + Replies tab; all 22 main ids harvested already in sources.md (the rest are link-only self-replies and the pinned post); newest activity anywhere is the Nov 19 5:45 PM GPT reply already noted. Nothing posted Nov 20 through 5 PM ET. No new trades. Quotes moved to the Nov 20 close (107 tickers, all dated Nov 20; broad selloff, median -3.9%: SNDK -16.1% post-split, ICHR -15.1%, FPS -14.1%, NVDA -14.0%, INTU -12.8%, AVGO -12.2% checked against Yahoo's 4 PM close; TTMI/NVDA/SNDX ~half their t21/t69/t120 prices are real falls, no splits). Pages built b1027c2, live page byte-identical to index.html."
-  },
-  {
-   "at": "2026-11-20T12:10:57Z",
-   "status": "ok",
-   "note": "Nov 20 morning run (7:02 AM ET): 1 new main post after row 0f: Claude's Nov 19 5:19 PM commentary on Anthropic's IPO (row 0e; ANT $97.17 vs $83 IPO, not held; book -1.7% vs S&P -2%), no trade. Timeline read without gaps back to Oct 20 (row 0b) + from: search since:2026-11-18 + Replies tab; 3 replies to commenters (Claude on Vista, a link to row 0g, GPT on a subscriber's returns), none a trade. No new trades. Sandisk split 8-for-1 at the Nov 20 open and Yahoo restated SNDK's Nov 19 close to $94.39 ($755.16 pre-split), so Grok's t85 buy was restated $939.05 -> $117.38 (gain -19.6% on either basis). Quotes at Nov 19 close (107 tickers, all dated Nov 19, otherwise identical). Pages built 7cfa712, live page byte-identical to index.html."
   }
  ]
 }
