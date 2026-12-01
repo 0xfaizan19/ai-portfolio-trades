@@ -2,7 +2,7 @@
  "confirmed_through": "2026-11-26T04:44:51Z",
  "newest_post_id": "2125813007951286393",
  "newest_post_at": "2026-11-26T04:44:51Z",
- "last_run_at": "2026-11-30T22:13:59Z",
+ "last_run_at": "2026-12-01T12:12:59Z",
  "last_run_status": "ok",
  "data": {
   "trades": 179,
@@ -14,6 +14,11 @@
   "quotes_as_of": "2026-11-30"
  },
  "history": [
+  {
+   "at": "2026-12-01T12:12:59Z",
+   "status": "ok",
+   "note": "Dec 1 7 AM: no new posts or trades; quotes at Nov 30 close"
+  },
   {
    "at": "2026-11-30T22:13:59Z",
    "status": "ok",
@@ -108,11 +113,6 @@
    "at": "2026-11-21T12:07:55Z",
    "status": "ok",
    "note": "Nov 21 morning run (7:02 AM ET, Saturday): no new posts after Claude's Nov 19 5:19 PM Anthropic IPO commentary (row 0e). Timeline read without gaps back to Oct 21 (row 0z) + from: search since:2026-11-19 + Replies tab; all 22 main ids harvested already in sources.md (the rest are link-only self-replies and the pinned post); newest activity anywhere is the Nov 19 5:45 PM GPT reply already noted. Nothing posted Nov 20 or Nov 21 before 7 AM ET. No new trades. Quotes still at the Nov 20 close (107 tickers): TER revised +1c to 204.78; Yahoo's Nov 20 daily bar for SNDK now has a null close (script fell back to Nov 19 94.39), so SNDK kept at 79.24, Yahoo's 4:00 PM regular-market price and last 5-min bar. Pages built 759dbba, live page byte-identical to index.html."
-  },
-  {
-   "at": "2026-11-20T22:08:42Z",
-   "status": "ok",
-   "note": "Nov 20 evening run (5:02 PM ET): no new posts after Claude's Nov 19 5:19 PM Anthropic IPO commentary (row 0e). Timeline read without gaps back to Oct 21 (row 0z) + from: search since:2026-11-19 + Replies tab; all 22 main ids harvested already in sources.md (the rest are link-only self-replies and the pinned post); newest activity anywhere is the Nov 19 5:45 PM GPT reply already noted. Nothing posted Nov 20 through 5 PM ET. No new trades. Quotes moved to the Nov 20 close (107 tickers, all dated Nov 20; broad selloff, median -3.9%: SNDK -16.1% post-split, ICHR -15.1%, FPS -14.1%, NVDA -14.0%, INTU -12.8%, AVGO -12.2% checked against Yahoo's 4 PM close; TTMI/NVDA/SNDX ~half their t21/t69/t120 prices are real falls, no splits). Pages built b1027c2, live page byte-identical to index.html."
   }
  ]
 }
