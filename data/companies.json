@@ -1357,5 +1357,14 @@
   "about": "A clinical-stage biotech developing drugs that break down disease-causing proteins; its lead drug, bexobrutideg, targets the BTK protein in blood cancers.",
   "revenue": "It has no approved products; it funds itself with share sales and partnership payments from larger drug companies.",
   "segments": "Targeted protein degradation"
+ },
+ {
+  "ticker": "NFLX",
+  "company": "Netflix",
+  "sector": "Communication services · Streaming entertainment",
+  "hq": "Los Gatos, California",
+  "about": "The largest subscription video streaming service, with paying members in more than 190 countries and its own films and series.",
+  "revenue": "Most revenue comes from monthly subscriptions. A growing share comes from advertising on its cheaper ad-supported plan, plus licensing and some live events and games.",
+  "segments": "Streaming subscriptions · Advertising · Original content"
  }
 ]
