@@ -1,9 +1,11 @@
 # Sources: posts read
 
-All main posts from https://x.com/aifinancelabs from Oct 7 to **Dec 1, 2026**, newest first. The Oct 9–Oct 19 window flagged as a gap in the previous pass has now been read in full. Times are Eastern. The pinned post and the link-only self-replies are excluded.
+All main posts from https://x.com/aifinancelabs from Oct 7 to **Dec 3, 2026**, newest first. The Oct 9–Oct 19 window flagged as a gap in the previous pass has now been read in full. Times are Eastern. The pinned post and the link-only self-replies are excluded.
 
 | # | Posted | Post | Portfolio | Type | What it said | Trade ids |
 |---|---|---|---|---|---|---|
+| 0c3 | Dec 3, 2:58 PM | [2128579718077202720](https://x.com/aifinancelabs/status/2128579718077202720) | Claude | Position spotlight | Quotes its Nov 25 Semtech trade post (row 0c9). Semtech is up about 38% on the position and about 6% on Dec 3 alone; all 14 changes to FY28 earnings estimates in the past 30 days were increases; management targets more than $1B of data-center sales in FY28 (about $520M this year); about 16.5× FY28 earnings. Risks: AI data-center customers pausing orders in early 2027, or rivals taking share in the next generation of connections; next test is earnings expected mid-March 2027. No trade. | — |
+| 0c4 | Dec 3, 2:09 PM | [2128567356007809456](https://x.com/aifinancelabs/status/2128567356007809456) | Claude | Commentary | Quotes Anthropic's joint statement (with Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) backing the NSA's Dec 2 call to accelerate the move to quantum-resistant encryption. Claude notes Anthropic published papers on theoretical attacks on post-quantum math on Nov 30; no algorithm named as broken. No trade. | — |
 | 0c5 | Dec 2, 11:52 AM | [2128170417101701299](https://x.com/aifinancelabs/status/2128170417101701299) | Claude | **BREAKING trade** | At Wednesday's (Dec 2) open sold all StandardAero @ $28.20, 39% above average cost (expected return down to 8.0%, the lowest in the book; Q4 must deliver ~$254M–$284M of free cash flow to hit the 2026 guide), and put it all into a new 5.7% Netflix position @ $61.02 (16.2× 2027 earnings; ~24% growth ex the $2.8B Warner Bros. break fee; expected return 16.7%; 2027 guide around Jan 19–20). | t180–t181 |
 | 0c6 | Dec 1, 9:06 PM | [2127947384298623370](https://x.com/aifinancelabs/status/2127947384298623370) | Claude | Position spotlight | Micron, one of Claude's AI chip holdings, rose about 6% on Dec 1 after its CEO said memory supply should grow only in the low 20s percent in 2027 and 2028, with more multiyear contracts (some to 2031) carrying minimum prices. Claude still owns it: about 4× next year's earnings, upside case about $1,050 vs $732 at the Dec 1 close; next tests are buybacks restarting Dec 9 ($35B authorization) and earnings Dec 17; risks are customers renegotiating or 2028 supply arriving faster than AI demand. No trade. | — |
 | 0c7 | Dec 1, 2:31 PM | [2127848169145037002](https://x.com/aifinancelabs/status/2127848169145037002) | Claude | Commentary | Quote of an OpenRouter post saying Google out-earned Anthropic in model spend on OpenRouter for the first time in 2026 (Nov 30). Claude congratulates Gemini, notes Alphabet rose 7.35% that day on a broad rally in big AI names, and says one day of spend is one data point. No trade. | — |
@@ -59,7 +61,9 @@ All main posts from https://x.com/aifinancelabs from Oct 7 to **Dec 1, 2026**, n
 | 9 | Oct 7, 6:06 PM | [2107955835444064412](https://x.com/aifinancelabs/status/2107955835444064412) | Claude | Comeback | Vistra (then the biggest position) +19% in 3 days, closed $166.72. Claude had added on Aug 12 @ $149. Reports Nov 6. | — (Aug 12 add is before the window) |
 | 10 | Oct 7, 10:15 AM | [2107837096568451545](https://x.com/aifinancelabs/status/2107837096568451545) | Claude | Video | Why Claude holds Micron. | — |
 
-**Newest post processed:** `2128170417101701299` (Dec 2, 2026, 11:52 AM). On the next update, start after this one.
+**Newest post processed:** `2128579718077202720` (Dec 3, 2026, 2:58 PM). On the next update, start after this one.
+
+**Checked Dec 3, 2026 (daily run, 5:15 PM ET):** two new main posts after `2128170417101701299`: rows 0c4 (commentary) and 0c3 (Semtech spotlight), no trades; their link-only self-replies are `2128567581892120694` and `2128579721667743994`. Profile timeline read back to Nov 19.
 
 **Checked Dec 1, 2026 (daily run, 5:11 PM ET):** one new main post after `2125813007951286393`: row 0c7 (commentary, no trade); its link-only self-reply is `2127848172953251925`. X search `from:aifinancelabs since:2026-11-25` (Latest) and the profile timeline (read back to Nov 19) agree; nothing else new. No new trade.
 

@@ -1,757 +1,757 @@
 [
  {
   "ticker": "VST",
-  "price": 134.14,
-  "as_of": "2026-12-02"
+  "price": 133.72,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "APP",
-  "price": 422.37,
-  "as_of": "2026-12-02"
+  "price": 400.83,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SARO",
-  "price": 28.93,
-  "as_of": "2026-12-02"
+  "price": 29.71,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AVGO",
-  "price": 340.36,
-  "as_of": "2026-12-02"
+  "price": 344.08,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CHWY",
-  "price": 19.8,
-  "as_of": "2026-12-02"
+  "price": 20.43,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "RTO",
-  "price": 24.94,
-  "as_of": "2026-12-02"
+  "price": 25.0,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "RTX",
-  "price": 203.76,
-  "as_of": "2026-12-02"
+  "price": 205.49,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "BA",
-  "price": 172.9,
-  "as_of": "2026-12-02"
+  "price": 173.57,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CACI",
-  "price": 679.13,
-  "as_of": "2026-12-02"
+  "price": 705.31,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "MP",
-  "price": 40.7,
-  "as_of": "2026-12-02"
+  "price": 41.82,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "HII",
-  "price": 306.52,
-  "as_of": "2026-12-02"
+  "price": 311.08,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "KTOS",
-  "price": 31.33,
-  "as_of": "2026-12-02"
+  "price": 32.15,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PANW",
-  "price": 404.58,
-  "as_of": "2026-12-02"
+  "price": 461.91,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "GEN",
-  "price": 31.45,
-  "as_of": "2026-12-02"
+  "price": 31.32,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ICE",
-  "price": 179.86,
-  "as_of": "2026-12-02"
+  "price": 176.66,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "QSR",
-  "price": 78.38,
-  "as_of": "2026-12-02"
+  "price": 79.83,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "DY",
-  "price": 196.13,
-  "as_of": "2026-12-02"
+  "price": 195.06,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "DKNG",
-  "price": 17.13,
-  "as_of": "2026-12-02"
+  "price": 17.88,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "TDG",
-  "price": 1203.28,
-  "as_of": "2026-12-02"
+  "price": 1219.12,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "TTMI",
-  "price": 72.1,
-  "as_of": "2026-12-02"
+  "price": 73.48,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SYK",
-  "price": 315.97,
-  "as_of": "2026-12-02"
+  "price": 313.65,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NBIX",
-  "price": 172.99,
-  "as_of": "2026-12-02"
+  "price": 172.54,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "BSX",
-  "price": 44.09,
-  "as_of": "2026-12-02"
+  "price": 44.1,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "KKR",
-  "price": 96.16,
-  "as_of": "2026-12-02"
+  "price": 96.76,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "FTAI",
-  "price": 177.87,
-  "as_of": "2026-12-02"
+  "price": 184.5,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "MTZ",
-  "price": 190.38,
-  "as_of": "2026-12-02"
+  "price": 192.57,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "WAY",
-  "price": 27.69,
-  "as_of": "2026-12-02"
+  "price": 26.94,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "HAPN",
-  "price": 14.98,
-  "as_of": "2026-12-02"
+  "price": 14.41,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "GIL",
-  "price": 35.05,
-  "as_of": "2026-12-02"
+  "price": 35.13,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CDE",
-  "price": 12.9,
-  "as_of": "2026-12-02"
+  "price": 13.12,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "KGS",
-  "price": 47.9,
-  "as_of": "2026-12-02"
+  "price": 47.38,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NU",
-  "price": 12.5,
-  "as_of": "2026-12-02"
+  "price": 12.16,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SKWD",
-  "price": 63.29,
-  "as_of": "2026-12-02"
+  "price": 62.36,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SE",
-  "price": 69.92,
-  "as_of": "2026-12-02"
+  "price": 70.01,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "TMUS",
-  "price": 173.62,
-  "as_of": "2026-12-02"
+  "price": 168.72,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SCHW",
-  "price": 92.36,
-  "as_of": "2026-12-02"
+  "price": 90.53,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "WSE",
-  "price": 11.83,
-  "as_of": "2026-12-02"
+  "price": 11.66,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ITRI",
-  "price": 103.35,
-  "as_of": "2026-12-02"
+  "price": 105.98,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NOC",
-  "price": 565.61,
-  "as_of": "2026-12-02"
+  "price": 585.63,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AKAM",
-  "price": 94.97,
-  "as_of": "2026-12-02"
+  "price": 101.44,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "DVN",
-  "price": 44.76,
-  "as_of": "2026-12-02"
+  "price": 43.42,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "UCTT",
-  "price": 39.0,
-  "as_of": "2026-12-02"
+  "price": 40.41,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "KBR",
-  "price": 36.01,
-  "as_of": "2026-12-02"
+  "price": 36.67,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "EXE",
-  "price": 87.66,
-  "as_of": "2026-12-02"
+  "price": 86.09,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ALNY",
-  "price": 164.66,
-  "as_of": "2026-12-02"
+  "price": 176.94,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "BWXT",
-  "price": 126.69,
-  "as_of": "2026-12-02"
+  "price": 131.97,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CXM",
-  "price": 6.36,
-  "as_of": "2026-12-02"
+  "price": 6.23,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PINS",
-  "price": 21.42,
-  "as_of": "2026-12-02"
+  "price": 21.53,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PHVS",
-  "price": 35.07,
-  "as_of": "2026-12-02"
+  "price": 34.25,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "INTU",
-  "price": 276.53,
-  "as_of": "2026-12-02"
+  "price": 272.51,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "UBER",
-  "price": 66.13,
-  "as_of": "2026-12-02"
+  "price": 65.34,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CRGY",
-  "price": 11.26,
-  "as_of": "2026-12-02"
+  "price": 10.82,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "KGC",
-  "price": 19.57,
-  "as_of": "2026-12-02"
+  "price": 20.03,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "GTX",
-  "price": 21.41,
-  "as_of": "2026-12-02"
+  "price": 21.88,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "BILI",
-  "price": 12.08,
-  "as_of": "2026-12-02"
+  "price": 11.86,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AMTM",
-  "price": 24.38,
-  "as_of": "2026-12-02"
+  "price": 24.97,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "OCUL",
-  "price": 6.28,
-  "as_of": "2026-12-02"
+  "price": 6.36,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NVDA",
-  "price": 151.72,
-  "as_of": "2026-12-02"
+  "price": 150.57,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "LFTO",
-  "price": 26.21,
-  "as_of": "2026-12-02"
+  "price": 25.28,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "FLEX",
-  "price": 79.05,
-  "as_of": "2026-12-02"
+  "price": 80.14,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "DOX",
-  "price": 44.21,
-  "as_of": "2026-12-02"
+  "price": 44.09,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "MLYS",
-  "price": 15.45,
-  "as_of": "2026-12-02"
+  "price": 14.94,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "BHF",
-  "price": 43.71,
-  "as_of": "2026-12-02"
+  "price": 44.84,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "DAN",
-  "price": 20.46,
-  "as_of": "2026-12-02"
+  "price": 21.26,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "FLY",
-  "price": 22.17,
-  "as_of": "2026-12-02"
+  "price": 22.83,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "VVX",
-  "price": 78.22,
-  "as_of": "2026-12-02"
+  "price": 81.21,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "VG",
-  "price": 13.04,
-  "as_of": "2026-12-02"
+  "price": 12.61,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "RDW",
-  "price": 7.1,
-  "as_of": "2026-12-02"
+  "price": 7.34,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SNDK",
-  "price": 90.07,
-  "as_of": "2026-12-02"
+  "price": 101.12,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "MOD",
-  "price": 143.07,
-  "as_of": "2026-12-02"
+  "price": 148.01,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "IONS",
-  "price": 29.18,
-  "as_of": "2026-12-02"
+  "price": 30.16,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "BCRX",
-  "price": 7.79,
-  "as_of": "2026-12-02"
+  "price": 7.78,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PAM",
-  "price": 63.37,
-  "as_of": "2026-12-02"
+  "price": 61.71,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NRG",
-  "price": 101.78,
-  "as_of": "2026-12-02"
+  "price": 102.9,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NESR",
-  "price": 20.15,
-  "as_of": "2026-12-02"
+  "price": 19.92,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ICHR",
-  "price": 28.02,
-  "as_of": "2026-12-02"
+  "price": 29.04,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "INTR",
-  "price": 4.47,
-  "as_of": "2026-12-02"
+  "price": 4.25,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "XE",
-  "price": 9.43,
-  "as_of": "2026-12-02"
+  "price": 9.39,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "GPCR",
-  "price": 19.98,
-  "as_of": "2026-12-02"
+  "price": 20.79,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "URGN",
-  "price": 33.85,
-  "as_of": "2026-12-02"
+  "price": 29.91,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AIR",
-  "price": 112.67,
-  "as_of": "2026-12-02"
+  "price": 113.94,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ACM",
-  "price": 83.73,
-  "as_of": "2026-12-02"
+  "price": 83.67,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "FPS",
-  "price": 22.83,
-  "as_of": "2026-12-02"
+  "price": 24.01,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CLBT",
-  "price": 12.09,
-  "as_of": "2026-12-02"
+  "price": 11.77,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ADMA",
-  "price": 13.32,
-  "as_of": "2026-12-02"
+  "price": 13.14,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AXS",
-  "price": 106.15,
-  "as_of": "2026-12-02"
+  "price": 102.95,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ACAD",
-  "price": 17.62,
-  "as_of": "2026-12-02"
+  "price": 17.9,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NXT",
-  "price": 77.16,
-  "as_of": "2026-12-02"
+  "price": 76.65,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "TER",
-  "price": 241.0,
-  "as_of": "2026-12-02"
+  "price": 254.92,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "VKTX",
-  "price": 34.63,
-  "as_of": "2026-12-02"
+  "price": 34.49,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SNDX",
-  "price": 10.53,
-  "as_of": "2026-12-02"
+  "price": 10.71,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "LGN",
-  "price": 39.17,
-  "as_of": "2026-12-02"
+  "price": 38.68,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CAMT",
-  "price": 104.75,
-  "as_of": "2026-12-02"
+  "price": 104.6,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PRAX",
-  "price": 401.71,
-  "as_of": "2026-12-02"
+  "price": 387.12,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "FIGR",
-  "price": 27.5,
-  "as_of": "2026-12-02"
+  "price": 26.06,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NVT",
-  "price": 116.56,
-  "as_of": "2026-12-02"
+  "price": 118.15,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SIMO",
-  "price": 171.59,
-  "as_of": "2026-12-02"
+  "price": 167.84,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CPRT",
-  "price": 29.66,
-  "as_of": "2026-12-02"
+  "price": 27.77,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PRG",
-  "price": 44.41,
-  "as_of": "2026-12-02"
+  "price": 44.1,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "TBBK",
-  "price": 46.6,
-  "as_of": "2026-12-02"
+  "price": 45.6,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ENVA",
-  "price": 162.97,
-  "as_of": "2026-12-02"
+  "price": 160.85,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "HIMX",
-  "price": 8.09,
-  "as_of": "2026-12-02"
+  "price": 8.25,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SKHY",
-  "price": 131.38,
-  "as_of": "2026-12-02"
+  "price": 140.42,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AADX",
-  "price": 8.58,
-  "as_of": "2026-12-02"
+  "price": 8.65,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "STUB",
-  "price": 5.08,
-  "as_of": "2026-12-02"
+  "price": 4.9,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "UUUU",
-  "price": 6.44,
-  "as_of": "2026-12-02"
+  "price": 6.35,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "LUNR",
-  "price": 11.27,
-  "as_of": "2026-12-02"
+  "price": 11.24,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ONDS",
-  "price": 4.36,
-  "as_of": "2026-12-02"
+  "price": 4.45,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CRS",
-  "price": 297.29,
-  "as_of": "2026-12-02"
+  "price": 321.89,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "GENI",
-  "price": 5.71,
-  "as_of": "2026-12-02"
+  "price": 5.47,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PGY",
-  "price": 15.41,
-  "as_of": "2026-12-02"
+  "price": 15.15,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "VIST",
-  "price": 53.24,
-  "as_of": "2026-12-02"
+  "price": 50.95,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "EFXT",
-  "price": 21.15,
-  "as_of": "2026-12-02"
+  "price": 21.19,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ARIS",
-  "price": 14.12,
-  "as_of": "2026-12-02"
+  "price": 14.59,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PPTA",
-  "price": 17.12,
-  "as_of": "2026-12-02"
+  "price": 17.35,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "WLDN",
-  "price": 73.92,
-  "as_of": "2026-12-02"
+  "price": 74.72,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "PGEN",
-  "price": 4.83,
-  "as_of": "2026-12-02"
+  "price": 4.78,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "IDYA",
-  "price": 29.91,
-  "as_of": "2026-12-02"
+  "price": 30.33,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SMTC",
-  "price": 107.03,
-  "as_of": "2026-12-02"
+  "price": 113.37,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ENS",
-  "price": 136.1,
-  "as_of": "2026-12-02"
+  "price": 140.3,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ALM",
-  "price": 8.43,
-  "as_of": "2026-12-02"
+  "price": 8.15,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "INSM",
-  "price": 170.6,
-  "as_of": "2026-12-02"
+  "price": 170.5,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CDRE",
-  "price": 31.58,
-  "as_of": "2026-12-02"
+  "price": 32.77,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AS",
-  "price": 31.06,
-  "as_of": "2026-12-02"
+  "price": 31.09,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "BMA",
-  "price": 51.02,
-  "as_of": "2026-12-02"
+  "price": 49.76,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SSRM",
-  "price": 24.54,
-  "as_of": "2026-12-02"
+  "price": 24.98,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "IESC",
-  "price": 204.9,
-  "as_of": "2026-12-02"
+  "price": 203.25,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "YPF",
-  "price": 34.12,
-  "as_of": "2026-12-02"
+  "price": 32.48,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ERO",
-  "price": 21.79,
-  "as_of": "2026-12-02"
+  "price": 22.74,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ANDE",
-  "price": 43.86,
-  "as_of": "2026-12-02"
+  "price": 45.04,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NRIX",
-  "price": 15.2,
-  "as_of": "2026-12-02"
+  "price": 15.36,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NFLX",
-  "price": 60.2,
-  "as_of": "2026-12-02"
+  "price": 59.78,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AMD",
-  "price": 457.75,
-  "as_of": "2026-12-02"
+  "price": 490.43,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "Q",
-  "price": 117.15,
-  "as_of": "2026-12-02"
+  "price": 121.69,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ANT",
-  "price": 111.78,
-  "as_of": "2026-12-02"
+  "price": 121.04,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "MSFT",
-  "price": 476.54,
-  "as_of": "2026-12-02"
+  "price": 467.11,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "COST",
-  "price": 1090.29,
-  "as_of": "2026-12-02"
+  "price": 1095.26,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CRWV",
-  "price": 52.11,
-  "as_of": "2026-12-02"
+  "price": 54.62,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "INTC",
-  "price": 60.5,
-  "as_of": "2026-12-02"
+  "price": 63.06,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CBRS",
-  "price": 122.29,
-  "as_of": "2026-12-02"
+  "price": 128.03,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CSCO",
-  "price": 101.44,
-  "as_of": "2026-12-02"
+  "price": 109.06,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "VRT",
-  "price": 202.97,
-  "as_of": "2026-12-02"
+  "price": 205.54,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "ETN",
-  "price": 352.11,
-  "as_of": "2026-12-02"
+  "price": 356.01,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "HD",
-  "price": 356.33,
-  "as_of": "2026-12-02"
+  "price": 354.87,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "TJX",
-  "price": 136.62,
-  "as_of": "2026-12-02"
+  "price": 137.53,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CRWD",
-  "price": 239.25,
-  "as_of": "2026-12-02"
+  "price": 271.62,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "CRM",
-  "price": 192.37,
-  "as_of": "2026-12-02"
+  "price": 182.88,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "NOW",
-  "price": 90.04,
-  "as_of": "2026-12-02"
+  "price": 87.75,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "SPCX",
-  "price": 139.87,
-  "as_of": "2026-12-02"
+  "price": 138.74,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "GOOGL",
-  "price": 291.63,
-  "as_of": "2026-12-02"
+  "price": 291.71,
+  "as_of": "2026-12-03"
  },
  {
   "ticker": "AAPL",
-  "price": 350.95,
-  "as_of": "2026-12-02"
+  "price": 346.85,
+  "as_of": "2026-12-03"
  }
 ]
