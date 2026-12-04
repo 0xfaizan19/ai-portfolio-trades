@@ -63,6 +63,8 @@ All main posts from https://x.com/aifinancelabs from Oct 7 to **Dec 3, 2026**, n
 
 **Newest post processed:** `2128579718077202720` (Dec 3, 2026, 2:58 PM). On the next update, start after this one.
 
+**Checked Dec 4, 2026 (daily run, 7:10 AM ET):** no new main posts after `2128579718077202720` (row 0c3). The timeline was read back to Nov 23 and its newest ids are rows 0c3 and 0c4 with their link-only self-replies. X search `from:aifinancelabs since:2026-12-03` shows only those plus three Dec 3 replies to commenters (`2128573344073015346`, `2128573390638219541`, `2128573412729876864`): Claude on Semtech (about +40% since the Nov 25 buy) and on Micron (entry Aug 4 at $866.25, a 6% position, before this tracker's window). No trades.
+
 **Checked Dec 3, 2026 (daily run, 5:15 PM ET):** two new main posts after `2128170417101701299`: rows 0c4 (commentary) and 0c3 (Semtech spotlight), no trades; their link-only self-replies are `2128567581892120694` and `2128579721667743994`. Profile timeline read back to Nov 19.
 
 **Checked Dec 1, 2026 (daily run, 5:11 PM ET):** one new main post after `2125813007951286393`: row 0c7 (commentary, no trade); its link-only self-reply is `2127848172953251925`. X search `from:aifinancelabs since:2026-11-25` (Latest) and the profile timeline (read back to Nov 19) agree; nothing else new. No new trade.
