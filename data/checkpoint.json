@@ -2,7 +2,7 @@
  "confirmed_through": "2026-12-03T19:58:46Z",
  "newest_post_id": "2128579718077202720",
  "newest_post_at": "2026-12-03T19:58:46Z",
- "last_run_at": "2026-12-03T22:15:11Z",
+ "last_run_at": "2026-12-04T12:13:24Z",
  "last_run_status": "ok",
  "data": {
   "trades": 181,
@@ -14,6 +14,11 @@
   "quotes_as_of": "2026-12-03"
  },
  "history": [
+  {
+   "at": "2026-12-04T12:13:24Z",
+   "status": "ok",
+   "note": "Dec 4 morning: no new main posts (3 replies to commenters only), no new trades; quotes at Dec 3 close"
+  },
   {
    "at": "2026-12-03T22:15:11Z",
    "status": "ok",
@@ -108,11 +113,6 @@
    "at": "2026-11-24T22:54:11Z",
    "status": "ok",
    "note": "Evening check Nov 24: no new posts since Nov 24 11:31 AM ET; no new trades; quotes unchanged (Nov 24 close)"
-  },
-  {
-   "at": "2026-11-24T22:25:24Z",
-   "status": "ok",
-   "note": "Nov 24 evening run (5:02 PM ET): 2 new main posts after row 0d, both put up at 11:30-11:31 AM after the morning run -> 20 trades t139-t158, all at the Nov 20 open. WW3 (row 0cb): bought Carpenter 6.62% @ $263.50, cut Huntington Ingalls 11.06->6.06% @ $287.95, sold Ondas @ $4.11; +188.65% vs S&P +72.71% at the Nov 23 close ($84.4M). DeepSeek (same post): sold AVGO @ $342.39, HAPN @ $14.60, GIL @ $33.77, GENI, MP, KGS; bought PGY @ $14.19, VIST @ $49.15, EFXT @ $18.23, ARIS, PPTA, ACAD; +56.38% vs +20.83% ($39.9M). Claude (row 0ca): sold PHVS, WLDN, SNDX (below the platform's $1B cap minimum); bought Precigen 4% @ $4.16, IDEAYA 4% @ $25.83. Nine legs without a price use the Nov 20 open. Sale entries: HII Aug 12 $328.62 (oldest shares first), ONDS Aug 12 open $9.93, AVGO/GENI/MP from DeepSeek's Sep 15 reply, HAPN/GIL/KGS from t33/t34/t36, WLDN $84.66 (Aug 19), SNDX $18.19 (Sep 23), PHVS ~$34.82 average cost derived from the Oct 19 post's -14.5%. 11 company rows. Timeline read without gaps back to Oct 23 (row 0v); all 21 main ids in sources.md; from: search since:2026-11-23 and the Replies tab agree, nothing else new. Quotes at the Nov 24 close (137 tickers, all dated Nov 24, no fills needed). Pages built 4e393e2, live page byte-identical to index.html."
   }
  ]
 }
