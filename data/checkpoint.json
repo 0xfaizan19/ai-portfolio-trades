@@ -2,7 +2,7 @@
  "confirmed_through": "2026-12-03T19:58:46Z",
  "newest_post_id": "2128579718077202720",
  "newest_post_at": "2026-12-03T19:58:46Z",
- "last_run_at": "2026-12-05T12:13:12Z",
+ "last_run_at": "2026-12-05T22:13:04Z",
  "last_run_status": "ok",
  "data": {
   "trades": 181,
@@ -14,6 +14,11 @@
   "quotes_as_of": "2026-12-04"
  },
  "history": [
+  {
+   "at": "2026-12-05T22:13:04Z",
+   "status": "ok",
+   "note": "Dec 5 evening: no new posts after Dec 3; timeline back to Nov 23 + search agree; quotes at Dec 4 close"
+  },
   {
    "at": "2026-12-05T12:13:12Z",
    "status": "ok",
@@ -108,11 +113,6 @@
    "at": "2026-11-26T12:16:44Z",
    "status": "ok",
    "note": "2 new posts, 21 trades t159-t179 at the Nov 25 open (Claude, WW3, Grok, Gemini); quotes at Nov 25 close"
-  },
-  {
-   "at": "2026-11-25T22:12:50Z",
-   "status": "ok",
-   "note": "no new posts, no new trades; scanned back to Nov 9; quotes at Nov 25 close"
   }
  ]
 }
