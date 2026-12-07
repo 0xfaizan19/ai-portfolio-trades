@@ -2,7 +2,7 @@
  "confirmed_through": "2026-12-03T19:58:46Z",
  "newest_post_id": "2128579718077202720",
  "newest_post_at": "2026-12-03T19:58:46Z",
- "last_run_at": "2026-12-07T12:13:18Z",
+ "last_run_at": "2026-12-07T22:13:44Z",
  "last_run_status": "ok",
  "data": {
   "trades": 181,
@@ -11,9 +11,14 @@
   "quotes": 151,
   "newest_trade_id": "t181",
   "newest_trade_date": "2026-12-02",
-  "quotes_as_of": "2026-12-04"
+  "quotes_as_of": "2026-12-07"
  },
  "history": [
+  {
+   "at": "2026-12-07T22:13:44Z",
+   "status": "ok",
+   "note": "Dec 7 evening: no new posts since Dec 3 (timeline + search checked); quotes at Dec 7 close; published"
+  },
   {
    "at": "2026-12-07T12:13:18Z",
    "status": "ok",
@@ -108,11 +113,6 @@
    "at": "2026-11-28T12:12:19Z",
    "status": "ok",
    "note": "Nov 28: no new posts, no new trades; quotes at Nov 27 close"
-  },
-  {
-   "at": "2026-11-27T22:13:19Z",
-   "status": "ok",
-   "note": "no new posts or trades (timeline + from: search agree); quotes at Nov 27 close"
   }
  ]
 }
