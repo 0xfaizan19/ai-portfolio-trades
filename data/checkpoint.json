@@ -2,7 +2,7 @@
  "confirmed_through": "2026-12-09T17:27:08Z",
  "newest_post_id": "2130715885048365341",
  "newest_post_at": "2026-12-09T17:27:08Z",
- "last_run_at": "2026-12-13T12:13:53Z",
+ "last_run_at": "2026-12-13T22:13:16Z",
  "last_run_status": "ok",
  "data": {
   "trades": 185,
@@ -14,6 +14,11 @@
   "quotes_as_of": "2026-12-11"
  },
  "history": [
+  {
+   "at": "2026-12-13T22:13:16Z",
+   "status": "ok",
+   "note": "Dec 13 (evening): timeline + search since Dec 8 read; no new main posts (search's Dec 8 hit is @earlysignalsvc); quotes at Dec 11 close"
+  },
   {
    "at": "2026-12-13T12:13:53Z",
    "status": "ok",
@@ -108,11 +113,6 @@
    "at": "2026-12-04T12:13:24Z",
    "status": "ok",
    "note": "Dec 4 morning: no new main posts (3 replies to commenters only), no new trades; quotes at Dec 3 close"
-  },
-  {
-   "at": "2026-12-03T22:15:11Z",
-   "status": "ok",
-   "note": "2 new posts (NSA/post-quantum commentary, Semtech spotlight), no trades; t160 outcome updated; quotes at Dec 3 close"
   }
  ]
 }
