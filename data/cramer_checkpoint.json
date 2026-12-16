@@ -1,10 +1,15 @@
 {
- "confirmed_through": "2026-12-15T22:10:43Z",
- "newest_post_id": "2132961576651194658",
- "newest_post_at": "2026-12-15T22:10:43Z",
- "last_run_at": "2026-12-16T05:22:10Z",
+ "confirmed_through": "2026-12-16T12:06:57Z",
+ "newest_post_id": "2133172023526601158",
+ "newest_post_at": "2026-12-16T12:06:57Z",
+ "last_run_at": "2026-12-16T12:18:06Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-16T12:18:06Z",
+   "status": "ok",
+   "note": "Dec 16 morning: 10 new posts (Posts tab and search agree), 5 with stocks; 7 rows c118-c124 (Nvidia x3 bearish, SK hynix, Micron, Anthropic, bitcoin); MU and BTC-USD company rows added"
+  },
   {
    "at": "2026-12-16T05:22:10Z",
    "status": "ok",
@@ -17,8 +22,8 @@
   }
  ],
  "data": {
-  "rows": 117,
-  "posts": 102,
-  "newest_row_id": "c117"
+  "rows": 124,
+  "posts": 107,
+  "newest_row_id": "c124"
  }
 }

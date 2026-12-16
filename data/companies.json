@@ -1429,5 +1429,50 @@
   "about": "Sells database and business software and runs Oracle Cloud Infrastructure, which rents out computing power, including large AI data-center contracts.",
   "revenue": "Cloud subscriptions and software support make up most of it, plus software licenses, hardware and services.",
   "segments": "Cloud and license · Hardware · Services"
+ },
+ {
+  "ticker": "BABA",
+  "company": "Alibaba",
+  "sector": "Consumer · E-commerce and cloud",
+  "hq": "Hangzhou, China",
+  "about": "China's largest e-commerce group, which also runs one of Asia's biggest cloud computing businesses. Its US-listed shares are American depositary shares.",
+  "revenue": "It earns commissions and advertising fees from merchants on Taobao and Tmall, sells cloud computing and AI services to businesses, and has international marketplaces, logistics and local-services arms.",
+  "segments": "Taobao and Tmall · Cloud Intelligence · International commerce · Local services and logistics"
+ },
+ {
+  "ticker": "XYL",
+  "company": "Xylem",
+  "sector": "Industrials · Water technology",
+  "hq": "Washington, D.C.",
+  "about": "A water technology company that makes pumps, treatment equipment, meters and software for moving, treating and measuring water.",
+  "revenue": "Utilities, industrial plants and building owners buy its pumps, treatment systems and smart meters, and pay for related software, servicing and analytics.",
+  "segments": "Water infrastructure · Applied water · Measurement and control solutions · Water solutions and services"
+ },
+ {
+  "ticker": "ATAT",
+  "company": "Atour Lifestyle",
+  "sector": "Consumer · Hotels",
+  "hq": "Shanghai, China",
+  "about": "A Chinese hotel group that runs mid-to-upscale hotel brands, mostly franchised, and sells retail goods such as bedding developed from its hotel rooms.",
+  "revenue": "It earns franchise and management fees from hotels run under its brands, room revenue from hotels it leases and operates, and sales of sleep and lifestyle products online.",
+  "segments": "Managed and franchised hotels · Leased hotels · Retail (bedding and lifestyle goods)"
+ },
+ {
+  "ticker": "MU",
+  "company": "Micron",
+  "sector": "Technology · Memory chips",
+  "hq": "Boise, Idaho",
+  "about": "One of the three big makers of computer memory chips (DRAM and NAND flash), including the high-bandwidth memory used in AI accelerators.",
+  "revenue": "It sells memory chips and storage products to makers of data-center servers, PCs, phones, cars and industrial equipment; prices swing with the memory cycle.",
+  "segments": "Compute and networking · Mobile · Storage · Embedded"
+ },
+ {
+  "ticker": "BTC-USD",
+  "company": "Bitcoin",
+  "sector": "Crypto · Cryptocurrency",
+  "hq": "None (decentralized network)",
+  "about": "The first and largest cryptocurrency, a digital asset recorded on a public blockchain run by independent miners and nodes.",
+  "revenue": "It is not a company and has no revenue. Miners are paid in newly issued bitcoin and transaction fees; holders profit only if the price rises.",
+  "segments": "Store of value · Payments network"
  }
 ]
