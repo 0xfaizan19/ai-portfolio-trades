@@ -291,7 +291,7 @@
  },
  {
   "ticker": "LFTO",
-  "price": 28.67,
+  "price": 28.66,
   "as_of": "2026-12-15"
  },
  {
@@ -752,6 +752,41 @@
  {
   "ticker": "AAPL",
   "price": 327.68,
+  "as_of": "2026-12-15"
+ },
+ {
+  "ticker": "ADBE",
+  "price": 198.12,
+  "as_of": "2026-12-15"
+ },
+ {
+  "ticker": "CAT",
+  "price": 528.5,
+  "as_of": "2026-12-15"
+ },
+ {
+  "ticker": "PFG",
+  "price": 93.22,
+  "as_of": "2026-12-15"
+ },
+ {
+  "ticker": "MMM",
+  "price": 178.25,
+  "as_of": "2026-12-15"
+ },
+ {
+  "ticker": "NET",
+  "price": 343.54,
+  "as_of": "2026-12-15"
+ },
+ {
+  "ticker": "TSLA",
+  "price": 366.18,
+  "as_of": "2026-12-15"
+ },
+ {
+  "ticker": "ORCL",
+  "price": 108.32,
   "as_of": "2026-12-15"
  }
 ]

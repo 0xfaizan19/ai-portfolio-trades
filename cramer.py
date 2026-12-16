@@ -83,6 +83,17 @@ def price_at(ticker, posted_utc, intraday, daily, company):
             return round(b[2], 2), end.isoformat(), f"{end:%-I:%M %p} ET, the last 5-minute bar before the post"
         b = day_bars[0]
         return round(b[1], 2), b[0].isoformat(), f"{b[0]:%-I:%M %p} ET, that day's first trade"
+    # Yahoo can leave a finished day's daily close empty for hours (seen Dec 15, 2026
+    # at midnight). Fill it from that day's 16:00 5-minute bar, else the last bar before 16:00.
+    filled = []
+    for b in daily:
+        if b[2] is None and session_close(b[0].date()) <= t:
+            same = [x for x in intraday if x[0].date() == b[0].date() and x[2] is not None
+                    and x[0] <= session_close(b[0].date())]
+            if same:
+                b = (b[0], b[1], same[-1][2])
+        filled.append(b)
+    daily = filled
     closes = [b for b in daily if b[2] is not None and session_close(b[0].date()) <= t]
     if closes:
         b = closes[-1]

@@ -1366,5 +1366,68 @@
   "about": "The largest subscription video streaming service, with paying members in more than 190 countries and its own films and series.",
   "revenue": "Most revenue comes from monthly subscriptions. A growing share comes from advertising on its cheaper ad-supported plan, plus licensing and some live events and games.",
   "segments": "Streaming subscriptions · Advertising · Original content"
+ },
+ {
+  "ticker": "ADBE",
+  "company": "Adobe",
+  "sector": "Technology · Software",
+  "hq": "San Jose, California",
+  "about": "Makes creative and document software: Photoshop, Illustrator, Premiere, Acrobat and Firefly AI, plus marketing software for big companies.",
+  "revenue": "Mostly subscriptions. Creative Cloud and Document Cloud (Acrobat) bring in most of it; the Experience Cloud sells analytics and marketing tools to businesses.",
+  "segments": "Digital Media · Digital Experience"
+ },
+ {
+  "ticker": "CAT",
+  "company": "Caterpillar",
+  "sector": "Industrials · Heavy machinery",
+  "hq": "Irving, Texas",
+  "about": "The largest maker of construction and mining equipment, and a big maker of diesel and gas engines, turbines and generator sets, including backup and prime power for data centers.",
+  "revenue": "It sells machines, engines and power systems through a worldwide dealer network, then earns more from parts, service and equipment financing.",
+  "segments": "Construction Industries · Resource Industries · Energy & Transportation · Financial Products"
+ },
+ {
+  "ticker": "PFG",
+  "company": "Principal Financial",
+  "sector": "Financials · Retirement and insurance",
+  "hq": "Des Moines, Iowa",
+  "about": "Runs workplace retirement plans such as 401(k)s, manages money for investors, and sells life and disability insurance.",
+  "revenue": "Fees on retirement plan and asset-management assets, plus insurance premiums and investment income.",
+  "segments": "Retirement and Income Solutions · Principal Asset Management · Benefits and Protection"
+ },
+ {
+  "ticker": "MMM",
+  "company": "3M",
+  "sector": "Industrials · Diversified manufacturing",
+  "hq": "Saint Paul, Minnesota",
+  "about": "Makes tens of thousands of industrial and consumer products, from adhesives, abrasives and films to safety gear and Post-it notes and Scotch tape. It spun off its health-care business as Solventum in 2024.",
+  "revenue": "Sells materials and finished products to manufacturers, electronics and auto makers, and retailers around the world.",
+  "segments": "Safety & Industrial · Transportation & Electronics · Consumer"
+ },
+ {
+  "ticker": "NET",
+  "company": "Cloudflare",
+  "sector": "Technology · Internet infrastructure",
+  "hq": "San Francisco, California",
+  "about": "Runs a global network that speeds up and protects websites and apps: content delivery, DDoS protection, zero-trust security and developer tools for running code at the edge.",
+  "revenue": "Subscriptions, from free and self-serve plans up to large enterprise contracts that grow with usage.",
+  "segments": "One segment"
+ },
+ {
+  "ticker": "TSLA",
+  "company": "Tesla",
+  "sector": "Consumer discretionary · Electric vehicles",
+  "hq": "Austin, Texas",
+  "about": "Makes electric cars and trucks, and also battery storage systems and solar products; it is developing self-driving software and humanoid robots.",
+  "revenue": "Mostly car sales, plus energy storage, regulatory credits, software, charging and service.",
+  "segments": "Automotive · Energy Generation and Storage"
+ },
+ {
+  "ticker": "ORCL",
+  "company": "Oracle",
+  "sector": "Technology · Software and cloud",
+  "hq": "Austin, Texas",
+  "about": "Sells database and business software and runs Oracle Cloud Infrastructure, which rents out computing power, including large AI data-center contracts.",
+  "revenue": "Cloud subscriptions and software support make up most of it, plus software licenses, hardware and services.",
+  "segments": "Cloud and license · Hardware · Services"
  }
 ]

@@ -1,10 +1,15 @@
 {
- "confirmed_through": "2026-11-23T17:15:40Z",
- "newest_post_id": "2124914793651884445",
- "newest_post_at": "2026-11-23T17:15:40Z",
- "last_run_at": "2026-11-23T21:49:19Z",
+ "confirmed_through": "2026-12-15T22:10:43Z",
+ "newest_post_id": "2132961576651194658",
+ "newest_post_at": "2026-12-15T22:10:43Z",
+ "last_run_at": "2026-12-16T05:22:10Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-16T05:22:10Z",
+   "status": "ok",
+   "note": "Dec 16 catch-up, owner asked for the last 6 days only: Dec 10-15 read (X search from:jimcramer since:2026-12-10, 47 own posts), 23 posts -> 28 rows c090-c117 (7 bullish, 6 bearish, 15 neutral), 7 new tickers (ADBE CAT PFG MMM NET TSLA ORCL). Nov 23-Dec 9 deliberately skipped. Fixed cramer.py: empty Yahoo daily close now filled from the 16:00 5-min bar."
+  },
   {
    "at": "2026-11-23T21:49:19Z",
    "status": "ok",
@@ -12,8 +17,8 @@
   }
  ],
  "data": {
-  "rows": 89,
-  "posts": 79,
-  "newest_row_id": "c089"
+  "rows": 117,
+  "posts": 102,
+  "newest_row_id": "c117"
  }
 }
