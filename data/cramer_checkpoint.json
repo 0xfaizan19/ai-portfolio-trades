@@ -1,10 +1,15 @@
 {
- "confirmed_through": "2026-12-16T12:06:57Z",
- "newest_post_id": "2133172023526601158",
- "newest_post_at": "2026-12-16T12:06:57Z",
- "last_run_at": "2026-12-16T12:18:06Z",
+ "confirmed_through": "2026-12-16T21:49:20Z",
+ "newest_post_id": "2133318583723884747",
+ "newest_post_at": "2026-12-16T21:49:20Z",
+ "last_run_at": "2026-12-16T22:17:36Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-16T22:17:36Z",
+   "status": "ok",
+   "note": "Dec 16 PM: 7 new posts (timeline + search agree), 4 with stocks -> 5 rows c125-c129 (NVDA x4, ANT); holiday post, two market-wide posts get no row"
+  },
   {
    "at": "2026-12-16T12:18:06Z",
    "status": "ok",
@@ -22,8 +27,8 @@
   }
  ],
  "data": {
-  "rows": 124,
-  "posts": 107,
-  "newest_row_id": "c124"
+  "rows": 129,
+  "posts": 111,
+  "newest_row_id": "c129"
  }
 }
