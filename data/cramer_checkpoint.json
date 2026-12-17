@@ -1,10 +1,15 @@
 {
- "confirmed_through": "2026-12-17T12:16:28Z",
- "newest_post_id": "2133536805739958576",
- "newest_post_at": "2026-12-17T12:16:28Z",
- "last_run_at": "2026-12-17T12:20:01Z",
+ "confirmed_through": "2026-12-17T21:30:34Z",
+ "newest_post_id": "2133676249524703614",
+ "newest_post_at": "2026-12-17T21:30:34Z",
+ "last_run_at": "2026-12-17T22:16:52Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-17T22:16:52Z",
+   "status": "ok",
+   "note": "Evening run Dec 17: 4 new posts, 3 rows (c132 NVDA bullish; c133 MU neutral, c134 MU bearish on Micron's results); 'sell the data center stocks' post (2133622867979907466) is sector-wide, no row. X markup changed: no time/tweetText tags, ids and times taken from status links and snowflakes."
+  },
   {
    "at": "2026-12-17T12:20:01Z",
    "status": "ok",
@@ -37,8 +42,8 @@
   }
  ],
  "data": {
-  "rows": 131,
-  "posts": 113,
-  "newest_row_id": "c131"
+  "rows": 134,
+  "posts": 116,
+  "newest_row_id": "c134"
  }
 }
