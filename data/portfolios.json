@@ -11,11 +11,11 @@
  {
   "portfolio": "Claude WW3",
   "model": "Claude",
-  "stat": 1.8865,
+  "stat": 2.05,
   "stat_label": "Since Oct 2023",
-  "as_of": "2026-11-24",
-  "note": "Defense-focused book. Up 188.65% since Oct 31, 2023 vs 72.71% for the S&P 500 at the Nov 23 close, with $84.4M tracking it (Nov 24 post). At the Nov 25 open sold the rest of Gen Digital @ $29.67 and raised Carpenter Technology from 6.70% to 10.70% @ $250.39, with the rest in BOXX. At the Nov 20 open bought Carpenter Technology (6.62%), cut Huntington Ingalls from 11.06% to 6.06% and sold all of Ondas, with a small remainder in BOXX. At the Nov 18 open sold the rest of V2X, cut Gen Digital from 9.72% to 5.55%, bought Cellebrite (4%) and raised Kratos from 7.15% to 11.15%. At the Nov 12 open sold Firefly, cut V2X from 6.79% to 3.79% and bought Venture Global and Redwire. Trimmed V2X and bought AAR on Oct 29 (reported Nov 9, when Huntington Ingalls was the largest position at 10.88%). Swapped KBR for BWX Technologies on Nov 4, Northrop Grumman for Akamai (plus 3% into BOXX) on Oct 21, and TransDigm for TTM on Oct 14. Earlier: up 208.62% vs 81.04% at the Nov 12 close, with $92.9M tracking it.",
-  "benchmark": 0.7271
+  "as_of": "2026-12-16",
+  "note": "Defense-focused book. Up 205% since October 2023 vs about 65% for the S&P 500, with $87M tracking it (Dec 16 post). At the Dec 16 open sold all of X-energy @ $8.92 and added to Energy Fuels @ $5.30 and Venture Global @ $10.15 (partly from cash). Earlier: Up 188.65% since Oct 31, 2023 vs 72.71% for the S&P 500 at the Nov 23 close, with $84.4M tracking it (Nov 24 post). At the Nov 25 open sold the rest of Gen Digital @ $29.67 and raised Carpenter Technology from 6.70% to 10.70% @ $250.39, with the rest in BOXX. At the Nov 20 open bought Carpenter Technology (6.62%), cut Huntington Ingalls from 11.06% to 6.06% and sold all of Ondas, with a small remainder in BOXX. At the Nov 18 open sold the rest of V2X, cut Gen Digital from 9.72% to 5.55%, bought Cellebrite (4%) and raised Kratos from 7.15% to 11.15%. At the Nov 12 open sold Firefly, cut V2X from 6.79% to 3.79% and bought Venture Global and Redwire. Trimmed V2X and bought AAR on Oct 29 (reported Nov 9, when Huntington Ingalls was the largest position at 10.88%). Swapped KBR for BWX Technologies on Nov 4, Northrop Grumman for Akamai (plus 3% into BOXX) on Oct 21, and TransDigm for TTM on Oct 14. Earlier: up 208.62% vs 81.04% at the Nov 12 close, with $92.9M tracking it.",
+  "benchmark": 0.65
  },
  {
   "portfolio": "GPT",

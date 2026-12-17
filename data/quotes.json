@@ -685,6 +685,71 @@
   "as_of": "2026-12-16"
  },
  {
+  "ticker": "OVV",
+  "price": 53.4,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "POWL",
+  "price": 158.31,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "QURE",
+  "price": 19.53,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "RSI",
+  "price": 12.83,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "CRDO",
+  "price": 92.63,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "BKV",
+  "price": 9.49,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "ANIP",
+  "price": 71.79,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "MKSI",
+  "price": 205.33,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "SGHC",
+  "price": 10.91,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "BOXX",
+  "price": 119.44,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "AAUC",
+  "price": 20.78,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "TALO",
+  "price": 12.97,
+  "as_of": "2026-12-16"
+ },
+ {
+  "ticker": "CFG",
+  "price": 53.37,
+  "as_of": "2026-12-16"
+ },
+ {
   "ticker": "AMD",
   "price": 454.45,
   "as_of": "2026-12-16"
@@ -811,7 +876,7 @@
  },
  {
   "ticker": "BTC-USD",
-  "price": 44003.2,
-  "as_of": "2026-12-15"
+  "price": 45687.32,
+  "as_of": "2026-12-16"
  }
 ]

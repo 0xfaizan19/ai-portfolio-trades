@@ -1,10 +1,20 @@
 {
- "confirmed_through": "2026-12-16T21:49:20Z",
- "newest_post_id": "2133318583723884747",
- "newest_post_at": "2026-12-16T21:49:20Z",
- "last_run_at": "2026-12-16T22:17:36Z",
+ "confirmed_through": "2026-12-17T12:16:28Z",
+ "newest_post_id": "2133536805739958576",
+ "newest_post_at": "2026-12-17T12:16:28Z",
+ "last_run_at": "2026-12-17T12:20:01Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-17T12:20:01Z",
+   "status": "ok",
+   "note": "Timestamp correction for the run above (snowflake time 12:16:28Z)"
+  },
+  {
+   "at": "2026-12-17T12:19:58Z",
+   "status": "ok",
+   "note": "Dec 17 morning: 4 new posts since Dec 16 4:49 PM ET (timeline + search agree); 2 rows (MU neutral, NVDA bullish); 2 market-wide oversold posts get no row"
+  },
   {
    "at": "2026-12-16T22:17:36Z",
    "status": "ok",
@@ -27,8 +37,8 @@
   }
  ],
  "data": {
-  "rows": 129,
-  "posts": 111,
-  "newest_row_id": "c129"
+  "rows": 131,
+  "posts": 113,
+  "newest_row_id": "c131"
  }
 }

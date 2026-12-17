@@ -1474,5 +1474,122 @@
   "about": "The first and largest cryptocurrency, a digital asset recorded on a public blockchain run by independent miners and nodes.",
   "revenue": "It is not a company and has no revenue. Miners are paid in newly issued bitcoin and transaction fees; holders profit only if the price rises.",
   "segments": "Store of value · Payments network"
+ },
+ {
+  "ticker": "OVV",
+  "company": "Ovintiv",
+  "sector": "Energy · Oil & gas exploration and production",
+  "hq": "Denver, Colorado",
+  "about": "A North American oil and natural gas producer with its main acreage in the Permian and Anadarko basins in the US and the Montney in Canada.",
+  "revenue": "It sells the oil, natural gas liquids and natural gas it pumps, so revenue moves with commodity prices and output volumes.",
+  "segments": "Permian · Montney · Anadarko"
+ },
+ {
+  "ticker": "POWL",
+  "company": "Powell Industries",
+  "sector": "Industrials · Electrical equipment",
+  "hq": "Houston, Texas",
+  "about": "A maker of custom electrical power distribution and control equipment such as switchgear and power control rooms.",
+  "revenue": "It builds engineered equipment to order for oil and gas, petrochemical, utility, data-center and other industrial customers, recognized as projects progress from its backlog.",
+  "segments": "Switchgear · Power control rooms · Service"
+ },
+ {
+  "ticker": "QURE",
+  "company": "uniQure",
+  "sector": "Health care · Gene therapy",
+  "hq": "Amsterdam, Netherlands",
+  "about": "A gene therapy company whose lead program, AMT-130, targets Huntington's disease.",
+  "revenue": "It earns royalties and milestone payments from Hemgenix, its hemophilia B gene therapy licensed to CSL Behring, while it spends on developing its own pipeline.",
+  "segments": "AMT-130 (Huntington's) · Hemgenix royalties · Pipeline"
+ },
+ {
+  "ticker": "RSI",
+  "company": "Rush Street Interactive",
+  "sector": "Consumer · Online gambling",
+  "hq": "Chicago, Illinois",
+  "about": "An online casino and sports betting operator running the BetRivers and PlayCasino brands in US states, Canada and Latin America.",
+  "revenue": "It keeps the net amount players lose on its online casino games and sports bets, after promotions and payments to partners and states.",
+  "segments": "Online casino · Online sports betting · Latin America"
+ },
+ {
+  "ticker": "CRDO",
+  "company": "Credo Technology",
+  "sector": "Technology · Semiconductors",
+  "hq": "San Jose, California",
+  "about": "A designer of high-speed connectivity chips and active electrical cables used to link servers and switches in data centers.",
+  "revenue": "It sells its active electrical cables, SerDes chips and optical DSPs to hyperscale data-center operators and equipment makers, and licenses some of its IP.",
+  "segments": "Active electrical cables · Optical DSPs · SerDes IP"
+ },
+ {
+  "ticker": "BKV",
+  "company": "BKV",
+  "sector": "Energy · Natural gas and power",
+  "hq": "Denver, Colorado",
+  "about": "A natural gas producer with assets in the Barnett Shale that also owns a stake in a Texas power plant joint venture and is developing carbon capture projects.",
+  "revenue": "Most of its revenue comes from selling natural gas and liquids; it also earns from power generation and plans carbon capture income.",
+  "segments": "Natural gas production · Power · Carbon capture"
+ },
+ {
+  "ticker": "AAUC",
+  "company": "Allied Gold",
+  "sector": "Materials · Gold mining",
+  "hq": "Toronto, Ontario",
+  "about": "A gold miner with operating mines in Africa and the Kurmuk project in Ethiopia, which is starting up.",
+  "revenue": "It sells the gold it produces from its African mines, so revenue moves with gold prices and production.",
+  "segments": "Sadiola (Mali) · Côte d'Ivoire mines · Kurmuk (Ethiopia)"
+ },
+ {
+  "ticker": "TALO",
+  "company": "Talos Energy",
+  "sector": "Energy · Offshore oil and gas",
+  "hq": "Houston, Texas",
+  "about": "An offshore oil and gas producer focused on the US Gulf of America, with development projects such as Monument.",
+  "revenue": "It sells the oil, natural gas and liquids it produces offshore, so revenue moves with crude prices and output.",
+  "segments": "Gulf production · Development projects · Exploration"
+ },
+ {
+  "ticker": "CFG",
+  "company": "Citizens Financial Group",
+  "sector": "Financials · Regional bank",
+  "hq": "Providence, Rhode Island",
+  "about": "One of the larger US regional banks, serving consumers and businesses mainly in New England, the Mid-Atlantic and the Midwest.",
+  "revenue": "It earns interest on loans above what it pays on deposits, plus fees from cards, wealth management, capital markets and mortgage banking.",
+  "segments": "Consumer banking · Commercial banking · Wealth"
+ },
+ {
+  "ticker": "ANIP",
+  "company": "ANI Pharmaceuticals",
+  "sector": "Health care · Pharmaceuticals",
+  "hq": "Baudette, Minnesota",
+  "about": "A drugmaker selling rare-disease medicines, led by Purified Cortrophin Gel, plus generic and established brand drugs.",
+  "revenue": "It sells branded rare-disease products, generic drugs and established brands, mainly in the US.",
+  "segments": "Rare disease · Generics · Established brands"
+ },
+ {
+  "ticker": "MKSI",
+  "company": "MKS Instruments",
+  "sector": "Technology · Semiconductor equipment",
+  "hq": "Andover, Massachusetts",
+  "about": "A supplier of instruments, subsystems and process-control products used in chipmaking, electronics manufacturing and specialty industrial uses.",
+  "revenue": "It sells vacuum, power, laser and photonics products to semiconductor equipment makers and other manufacturers, plus chemistry and equipment for printed circuit boards.",
+  "segments": "Semiconductor · Electronics & packaging · Specialty industrial"
+ },
+ {
+  "ticker": "SGHC",
+  "company": "Super Group",
+  "sector": "Consumer · Online gambling",
+  "hq": "Guernsey",
+  "about": "An online gambling company that owns the Betway sports betting brand and the Spin casino brands.",
+  "revenue": "It keeps the net amount customers lose on its online sports bets and casino games across Africa, Europe and Canada.",
+  "segments": "Betway · Spin · Africa"
+ },
+ {
+  "ticker": "BOXX",
+  "company": "Alpha Architect 1-3 Month Box ETF",
+  "sector": "ETF · Cash equivalent",
+  "hq": "Broomall, Pennsylvania (Alpha Architect)",
+  "about": "An exchange-traded fund that aims to earn returns close to short-term Treasury bills by holding box-spread options positions.",
+  "revenue": "It is a fund, not a company: holders earn the yield built into its box spreads, close to T-bill rates, minus the fund's fee.",
+  "segments": "Box-spread options · T-bill-like yield"
  }
 ]

@@ -2191,5 +2191,39 @@
   "price_then": 122.96,
   "price_then_at": "2026-12-16T15:10:00-05:00",
   "price_then_label": "3:10 PM ET, the last 5-minute bar before the post"
+ },
+ {
+  "id": "c130",
+  "post_id": "2133484217061548500",
+  "post": "https://x.com/jimcramer/status/2133484217061548500",
+  "posted_at": "2026-12-17T08:47:30Z",
+  "date": "2026-12-17",
+  "time": "3:47 AM",
+  "ticker": "MU",
+  "company": "Micron",
+  "kind": "Stock",
+  "stance": "Neutral",
+  "said": "Previews Micron's results due that evening, calling it arguably the most important quarterly report of the month.",
+  "shot": "cramer/2133484217061548500.webp",
+  "price_then": 801.79,
+  "price_then_at": "2026-12-16T16:00:00-05:00",
+  "price_then_label": "Dec 16 close (posted before the open)"
+ },
+ {
+  "id": "c131",
+  "post_id": "2133536805739958576",
+  "post": "https://x.com/jimcramer/status/2133536805739958576",
+  "posted_at": "2026-12-17T12:16:28Z",
+  "date": "2026-12-17",
+  "time": "7:16 AM",
+  "ticker": "NVDA",
+  "company": "Nvidia",
+  "kind": "Stock",
+  "stance": "Bullish",
+  "said": "Calls it incredible that the president is fully behind Jensen Huang on getting China hooked on Nvidia chips, while wondering if the company will still need a government backstop.",
+  "shot": "cramer/2133536805739958576.webp",
+  "price_then": 123.28,
+  "price_then_at": "2026-12-16T16:00:00-05:00",
+  "price_then_label": "Dec 16 close (posted before the open)"
  }
 ]
