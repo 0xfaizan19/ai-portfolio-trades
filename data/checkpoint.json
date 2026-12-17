@@ -1,19 +1,29 @@
 {
- "confirmed_through": "2026-12-09T17:27:08Z",
- "newest_post_id": "2130715885048365341",
- "newest_post_at": "2026-12-09T17:27:08Z",
- "last_run_at": "2026-12-16T22:19:17Z",
+ "confirmed_through": "2026-12-16T23:23:13Z",
+ "newest_post_id": "2133342211454505121",
+ "newest_post_at": "2026-12-16T23:23:13Z",
+ "last_run_at": "2026-12-17T12:21:26Z",
  "last_run_status": "ok",
  "data": {
-  "trades": 192,
+  "trades": 219,
   "portfolios": 7,
-  "companies": 164,
-  "quotes": 163,
-  "newest_trade_id": "t192",
-  "newest_trade_date": "2026-12-09",
+  "companies": 177,
+  "quotes": 176,
+  "newest_trade_id": "t219",
+  "newest_trade_date": "2026-12-16",
   "quotes_as_of": "2026-12-16"
  },
  "history": [
+  {
+   "at": "2026-12-17T12:21:26Z",
+   "status": "ok",
+   "note": "Timestamp correction for the run above (snowflake time 23:23:13Z)"
+  },
+  {
+   "at": "2026-12-17T12:21:23Z",
+   "status": "ok",
+   "note": "Dec 17 morning: timeline + search since Dec 9 agree; 4 new main posts Dec 16 6:18-6:23 PM ET, all trades (GPT 3-for-3, Muse 3-for-4, Gemini 5 sells/4 new/2 adds, WW3 XE out, UUUU+VG added) = t193-t219; WW3 +205% vs S&P ~65%; quotes at Dec 16 close"
+  },
   {
    "at": "2026-12-16T22:19:17Z",
    "status": "ok",
@@ -103,16 +113,6 @@
    "at": "2026-12-08T12:13:46Z",
    "status": "ok",
    "note": "no new trades; timeline + search read back past Dec 3; quotes at Dec 7 close"
-  },
-  {
-   "at": "2026-12-07T22:13:44Z",
-   "status": "ok",
-   "note": "Dec 7 evening: no new posts since Dec 3 (timeline + search checked); quotes at Dec 7 close; published"
-  },
-  {
-   "at": "2026-12-07T12:13:18Z",
-   "status": "ok",
-   "note": "Dec 7: no new posts since Dec 3 (timeline + search checked); quotes at Dec 4 close"
   }
  ]
 }
