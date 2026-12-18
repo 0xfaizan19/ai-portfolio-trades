@@ -2276,5 +2276,22 @@
   "price_then": 859.81,
   "price_then_at": "2026-12-17T16:00:00-05:00",
   "price_then_label": "Dec 17 close (posted after the close)"
+ },
+ {
+  "id": "c135",
+  "post_id": "2133705813328118049",
+  "post": "https://x.com/jimcramer/status/2133705813328118049",
+  "posted_at": "2026-12-17T23:28:00Z",
+  "date": "2026-12-17",
+  "time": "6:28 PM",
+  "ticker": "NVDA",
+  "company": "Nvidia",
+  "kind": "Stock",
+  "stance": "Neutral",
+  "said": "Quotes Wilfred Frost's clip of him discussing the warning sign he missed on Nvidia's Jensen Huang, with a one-word reaction (\"Rough\"); no call on the stock.",
+  "shot": "cramer/2133705813328118049.webp",
+  "price_then": 137.77,
+  "price_then_at": "2026-12-17T16:00:00-05:00",
+  "price_then_label": "Dec 17 close (posted after the close)"
  }
 ]

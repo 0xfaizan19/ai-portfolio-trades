@@ -1,10 +1,15 @@
 {
- "confirmed_through": "2026-12-17T21:30:34Z",
- "newest_post_id": "2133676249524703614",
- "newest_post_at": "2026-12-17T21:30:34Z",
- "last_run_at": "2026-12-17T22:16:52Z",
+ "confirmed_through": "2026-12-17T23:28:00Z",
+ "newest_post_id": "2133705813328118049",
+ "newest_post_at": "2026-12-17T23:28:00Z",
+ "last_run_at": "2026-12-18T12:14:12Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-18T12:14:12Z",
+   "status": "ok",
+   "note": "1 new post (Rough, quoting Wilfred Frost's Jensen Huang clip): c135 NVDA Neutral"
+  },
   {
    "at": "2026-12-17T22:16:52Z",
    "status": "ok",
@@ -42,8 +47,8 @@
   }
  ],
  "data": {
-  "rows": 134,
-  "posts": 116,
-  "newest_row_id": "c134"
+  "rows": 135,
+  "posts": 117,
+  "newest_row_id": "c135"
  }
 }
