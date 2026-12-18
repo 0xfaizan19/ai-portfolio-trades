@@ -2293,5 +2293,22 @@
   "price_then": 137.77,
   "price_then_at": "2026-12-17T16:00:00-05:00",
   "price_then_label": "Dec 17 close (posted after the close)"
+ },
+ {
+  "id": "c136",
+  "post_id": "2133922876143333676",
+  "post": "https://x.com/jimcramer/status/2133922876143333676",
+  "posted_at": "2026-12-18T13:50:34Z",
+  "date": "2026-12-18",
+  "time": "8:50 AM",
+  "ticker": "MU",
+  "company": "Micron",
+  "kind": "Stock",
+  "stance": "Bullish",
+  "said": "Says Micron beat on every HBM line, which is what matters, and is still signing strategic partnerships; argues the stock is being unfairly punished, at about 4.5 times earnings, only for calling its buyback \"opportunistic\".",
+  "shot": "cramer/2133922876143333676.webp",
+  "price_then": 859.81,
+  "price_then_at": "2026-12-17T16:00:00-05:00",
+  "price_then_label": "Dec 17 close (posted before the open)"
  }
 ]

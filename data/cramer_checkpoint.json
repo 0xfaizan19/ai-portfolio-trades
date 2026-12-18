@@ -1,10 +1,15 @@
 {
- "confirmed_through": "2026-12-17T23:28:00Z",
- "newest_post_id": "2133705813328118049",
- "newest_post_at": "2026-12-17T23:28:00Z",
- "last_run_at": "2026-12-18T12:14:12Z",
+ "confirmed_through": "2026-12-18T18:50:08Z",
+ "newest_post_id": "2133998261841080600",
+ "newest_post_at": "2026-12-18T18:50:08Z",
+ "last_run_at": "2026-12-18T22:13:51Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-18T22:13:51Z",
+   "status": "ok",
+   "note": "2 new posts Dec 18: Micron bullish (c136); beach post, no row"
+  },
   {
    "at": "2026-12-18T12:14:12Z",
    "status": "ok",
@@ -47,8 +52,8 @@
   }
  ],
  "data": {
-  "rows": 135,
-  "posts": 117,
-  "newest_row_id": "c135"
+  "rows": 136,
+  "posts": 118,
+  "newest_row_id": "c136"
  }
 }
