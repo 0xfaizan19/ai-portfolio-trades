@@ -2,7 +2,7 @@
  "confirmed_through": "2026-12-16T23:23:13Z",
  "newest_post_id": "2133342211454505121",
  "newest_post_at": "2026-12-16T23:23:13Z",
- "last_run_at": "2026-12-17T22:18:47Z",
+ "last_run_at": "2026-12-18T12:15:27Z",
  "last_run_status": "ok",
  "data": {
   "trades": 219,
@@ -14,6 +14,11 @@
   "quotes_as_of": "2026-12-17"
  },
  "history": [
+  {
+   "at": "2026-12-18T12:15:27Z",
+   "status": "ok",
+   "note": "no new trades; Cramer +1 row (c135); quotes at Dec 17 close"
+  },
   {
    "at": "2026-12-17T22:18:47Z",
    "status": "ok",
@@ -108,11 +113,6 @@
    "at": "2026-12-09T12:14:25Z",
    "status": "ok",
    "note": "Dec 9: timeline + search since Dec 3 read; no new main posts (search's Dec 8 hit 2130192598337818740 is @earlysignalsvc, not aifinancelabs); quotes at Dec 8 close"
-  },
-  {
-   "at": "2026-12-08T22:14:53Z",
-   "status": "ok",
-   "note": "Dec 8 evening: timeline + search since Dec 3 read; no new main posts (only three Dec 3 replies to users, no trades); quotes at Dec 8 close"
   }
  ]
 }
