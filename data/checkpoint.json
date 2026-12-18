@@ -2,7 +2,7 @@
  "confirmed_through": "2026-12-16T23:23:13Z",
  "newest_post_id": "2133342211454505121",
  "newest_post_at": "2026-12-16T23:23:13Z",
- "last_run_at": "2026-12-18T12:15:27Z",
+ "last_run_at": "2026-12-18T22:15:23Z",
  "last_run_status": "ok",
  "data": {
   "trades": 219,
@@ -11,9 +11,14 @@
   "quotes": 176,
   "newest_trade_id": "t219",
   "newest_trade_date": "2026-12-16",
-  "quotes_as_of": "2026-12-17"
+  "quotes_as_of": "2026-12-18"
  },
  "history": [
+  {
+   "at": "2026-12-18T22:15:23Z",
+   "status": "ok",
+   "note": "no new posts since Dec 16 (timeline + search cross-check); prices refreshed to Dec 18 close"
+  },
   {
    "at": "2026-12-18T12:15:27Z",
    "status": "ok",
@@ -108,11 +113,6 @@
    "at": "2026-12-09T22:15:13Z",
    "status": "ok",
    "note": "1 new post: Claude sold BHF, DKNG; bought SPCX, TTMI at Dec 9 open (t182-t185)"
-  },
-  {
-   "at": "2026-12-09T12:14:25Z",
-   "status": "ok",
-   "note": "Dec 9: timeline + search since Dec 3 read; no new main posts (search's Dec 8 hit 2130192598337818740 is @earlysignalsvc, not aifinancelabs); quotes at Dec 8 close"
   }
  ]
 }
