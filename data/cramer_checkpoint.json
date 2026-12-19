@@ -2,9 +2,14 @@
  "confirmed_through": "2026-12-18T18:50:08Z",
  "newest_post_id": "2133998261841080600",
  "newest_post_at": "2026-12-18T18:50:08Z",
- "last_run_at": "2026-12-18T22:13:51Z",
+ "last_run_at": "2026-12-19T12:13:17Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-19T12:13:17Z",
+   "status": "ok",
+   "note": "no new posts since Dec 18 1:50 PM ET (profile + search checked Dec 19 7:15 AM)"
+  },
   {
    "at": "2026-12-18T22:13:51Z",
    "status": "ok",
