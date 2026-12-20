@@ -1,10 +1,15 @@
 {
- "confirmed_through": "2026-12-19T17:36:14Z",
- "newest_post_id": "2134342056134787114",
- "newest_post_at": "2026-12-19T17:36:14Z",
- "last_run_at": "2026-12-19T22:13:24Z",
+ "confirmed_through": "2026-12-20T01:11:55Z",
+ "newest_post_id": "2134456732017455322",
+ "newest_post_at": "2026-12-20T01:11:55Z",
+ "last_run_at": "2026-12-20T12:13:47Z",
  "last_run_status": "ok",
  "history": [
+  {
+   "at": "2026-12-20T12:13:47Z",
+   "status": "ok",
+   "note": "1 new post (Dec 19 wedding congratulations, personal), no rows; profile and search matched"
+  },
   {
    "at": "2026-12-19T22:13:24Z",
    "status": "ok",
