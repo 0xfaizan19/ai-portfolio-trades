@@ -89,7 +89,7 @@ Gain/loss is **calculated, not stored** (see the trade log notes in section 4). 
 
 ### `data/quotes.json`: latest price per ticker
 
-`[{ticker, price, as_of}]`: the latest daily close from Yahoo Finance (`.../v8/finance/chart/<T>?range=5d&interval=1d`, last close), for every ticker in trades.json **and** cramer.json. **Refresh it on every update.** Since Nov 23, 2026 `refresh_quotes.py` handles two Yahoo quirks itself: during market hours it skips today's unfinished bar (so a mid-session run keeps the last real close), and when Yahoo leaves a finished day's close empty (Sandisk, Nov 20) it uses that day's 4:00 PM price, the close already stored for that day, or the 4:00 PM bar, in that order, and prints a `note:` line saying which. It still lists any ticker whose close is older than the rest; check that line. The "How it has gone so far" box uses it:
+`[{ticker, price, as_of}]`: the latest daily close from Yahoo Finance (`.../v8/finance/chart/<T>?range=5d&interval=1d`, last close), **for stocks still held only** (owner's rule, Dec 21, 2026): a ticker is held if its latest trade in any portfolio is a Buy or a Trim. A sold stock is refreshed once, on the first run after the sale (while its stored close is older than the sale date), and then stays frozen, so its "after the sale" P&L is fixed from then on. Cramer-only tickers are never refreshed. `refresh_quotes.py` does all of this itself; run it on every update. Since Nov 23, 2026 `refresh_quotes.py` handles two Yahoo quirks itself: during market hours it skips today's unfinished bar (so a mid-session run keeps the last real close), and when Yahoo leaves a finished day's close empty (Sandisk, Nov 20) it uses that day's 4:00 PM price, the close already stored for that day, or the 4:00 PM bar, in that order, and prints a `note:` line saying which. It still lists any ticker whose close is older than the rest; check that line. The "How it has gone so far" box uses it:
 - Buy: P&L = current ÷ buy price − 1
 - Sell: P&L = (sale price − current) ÷ sale price, so it's positive (green) when the stock fell after the sale
 
@@ -278,6 +278,8 @@ Rules:
 - Notion was the owner's first choice of home for this, but no Notion connection was available, so it became a dashboard instead. A Figma version was made and then dropped.
 
 ## 7. Jim Cramer on X: how to update it
+
+> **Paused Dec 21, 2026 (owner's request).** The scheduled task no longer reads @jimcramer or runs `cramer.py`; the section stays frozen at its last update (posts through Dec 15, 2026). The steps below are kept in case it is turned back on.
 
 ### What gets recorded
 

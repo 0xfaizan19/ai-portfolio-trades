@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Refresh data/quotes.json: the latest daily close for every ticker in
-trades.json and in cramer.json (the Jim Cramer section).
+"""Refresh data/quotes.json: the latest daily close for every stock still held
+(per trades.json), and once more for a stock on the first run after it is sold.
+Every other price already in quotes.json (sold stocks, the Jim Cramer section)
+is kept frozen as it is.
 
 Yahoo Finance daily bars. Tickers that are not quoted in USD (anything with a
 dot suffix, e.g. 000660.KS) are skipped on purpose — the dashboard shows no
@@ -71,17 +73,44 @@ def tickers_from(path, key="ticker"):
     except FileNotFoundError:
         return []
 
-def main():
-    seen, tickers = set(), []
-    for tk in tickers_from(ROOT / "data/trades.json") + tickers_from(ROOT / "data/cramer.json"):
-        if tk in seen or "." in tk:                     # keep first-seen order, skip non-USD listings
-            continue
-        seen.add(tk); tickers.append(tk)
+def last_sells(trades):
+    """Split trades.json tickers into (active, closed).
+    active: still held in at least one portfolio (its latest trade there is a Buy or a Trim).
+    closed: {ticker: date of the sale that closed it}, taken as the latest such sale."""
+    last = {}
+    for r in sorted(trades, key=lambda r: (r["date"], r["id"])):
+        last[(r["portfolio"], r["ticker"])] = r
+    active, closed = set(), {}
+    for (_, tk), r in last.items():
+        if r["action"] == "Buy" or str(r.get("size") or "").startswith("Trim"):
+            active.add(tk)
+        else:
+            closed[tk] = max(closed.get(tk, ""), r["date"])
+    for tk in active:
+        closed.pop(tk, None)
+    return active, closed
 
+def main():
+    # Since Dec 21, 2026 (owner's rule): quote only stocks still held, plus a sold stock once,
+    # on the first run after the sale. After that its price stays frozen. Cramer tickers are
+    # no longer refreshed; their stored prices are kept as they are.
+    trades = json.load(open(ROOT / "data/trades.json"))
+    active, closed = last_sells(trades)
     try:
         stored = {q["ticker"]: q for q in json.load(open(ROOT / "data/quotes.json"))}
     except FileNotFoundError:
         stored = {}
+    seen, tickers, frozen = set(), [], []
+    for tk in [r["ticker"] for r in trades] + tickers_from(ROOT / "data/cramer.json") + list(stored):
+        if tk in seen or "." in tk:                     # keep first-seen order, skip non-USD listings
+            continue
+        seen.add(tk)
+        prev = stored.get(tk)
+        if tk in active or (tk in closed and (not prev or prev.get("as_of", "") < closed[tk])):
+            tickers.append(tk)                          # held, or sold and not yet quoted after the sale
+        elif prev:
+            frozen.append(prev)                         # sold and already quoted after the sale, or Cramer-only
+
     out, failed, notes = [], [], []
     for tk in tickers:
         try:
@@ -91,15 +120,17 @@ def main():
                 notes.append(f"{tk}: {note}")
         except Exception as e:
             failed.append(f"{tk} ({type(e).__name__})")
+            if stored.get(tk):
+                frozen.append(stored[tk])               # keep the last good price rather than drop the ticker
 
     if failed:
         print("could not quote:", ", ".join(failed), file=sys.stderr)
     if not out or len(failed) > len(tickers) / 4:
         sys.exit(f"too many quote failures ({len(failed)}/{len(tickers)}) — quotes.json left unchanged")
 
-    json.dump(out, open(ROOT / "data/quotes.json", "w"), indent=1)
+    json.dump(out + frozen, open(ROOT / "data/quotes.json", "w"), indent=1)
     days = sorted({r["as_of"] for r in out})
-    print(f"quotes.json: {len(out)} tickers, close dated {days[-1]}"
+    print(f"quotes.json: {len(out)} tickers refreshed, close dated {days[-1]}; {len(frozen)} kept frozen"
           + (f" ({len(failed)} skipped)" if failed else ""))
     for n in notes:
         print("  note:", n)
