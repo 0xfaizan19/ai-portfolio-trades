@@ -279,7 +279,7 @@ Rules:
 
 ## 7. Jim Cramer on X: how to update it
 
-> **Paused Dec 21, 2026 (owner's request).** The scheduled task no longer reads @jimcramer or runs `cramer.py`; the section stays frozen at its last update (posts through Dec 15, 2026). The steps below are kept in case it is turned back on.
+> **Paused Dec 21, 2026 (owner's request).** The scheduled task no longer reads @jimcramer or runs `cramer.py`; the section stays frozen at its last update (posts through Dec 15, 2026). The section is also **hidden** on the dashboard (`hidden` on `<section id="cramer">` and the nav link commented out, in both dashboard pages); remove those to show it again. The data is still in the page. The steps below are kept in case it is turned back on.
 
 ### What gets recorded
 
