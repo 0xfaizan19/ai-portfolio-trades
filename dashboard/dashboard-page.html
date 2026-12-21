@@ -172,7 +172,7 @@
   <header class="aft-head" id="top">
     <div>
       <h1>AI Portfolio Trades</h1>
-      <nav class="aft-jump" aria-label="Sections"><a href="#log">Trade log</a><a href="#cramer">Jim Cramer on X</a></nav>
+      <nav class="aft-jump" aria-label="Sections"><a href="#log">Trade log</a><!-- Cramer link hidden Dec 21, 2026: <a href="#cramer">Jim Cramer on X</a> --></nav>
     </div>
     <div class="aft-updated"><span class="aft-updot"></span><span>Last updated <b id="updated-val" data-source="meta" data-field="updated" data-row="0">—</b></span></div>
   </header>
@@ -206,7 +206,8 @@
     </div>
   </section>
 
-  <section class="aft-card" id="cramer">
+  <!-- Jim Cramer section hidden Dec 21, 2026 (owner's request). Remove "hidden" to bring it back. -->
+  <section class="aft-card" id="cramer" hidden>
     <h2>Jim Cramer on X</h2>
     <p class="aft-sub" id="cr-sub">Stocks he posts about on X (@jimcramer) and whether he sounded bullish or bearish. Click a row to see the post and more about the stock.</p>
     <div class="aft-crstats" id="cr-stats"></div>
@@ -913,7 +914,7 @@ function drawCrModal(id) {
 
 function openCramer(id) {
   const dlg = document.getElementById('cr-dialog');
-  if (!dlg) return;
+  if (!dlg || document.getElementById('cramer')?.hidden) return;   // section hidden: old shared links do nothing
   window.aftView.cramer = id;
   if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); }
   drawCrModal(id);
