@@ -1591,5 +1591,77 @@
   "about": "An exchange-traded fund that aims to earn returns close to short-term Treasury bills by holding box-spread options positions.",
   "revenue": "It is a fund, not a company: holders earn the yield built into its box spreads, close to T-bill rates, minus the fund's fee.",
   "segments": "Box-spread options · T-bill-like yield"
+ },
+ {
+  "ticker": "CLDX",
+  "company": "Celldex Therapeutics",
+  "sector": "Healthcare · Biotech",
+  "hq": "Hampton, New Jersey",
+  "about": "A biotech company developing antibody drugs. Its lead drug, barzolvolimab, targets mast cells to treat chronic hives and related conditions.",
+  "revenue": "It has no approved product yet. It funds its research mainly by selling shares, plus small amounts from grants and contract work.",
+  "segments": "Barzolvolimab · Antibody pipeline"
+ },
+ {
+  "ticker": "AGIO",
+  "company": "Agios Pharmaceuticals",
+  "sector": "Healthcare · Biotech",
+  "hq": "Cambridge, Massachusetts",
+  "about": "A biotech company focused on rare blood disorders. Its drug mitapivat treats PK deficiency and thalassemia.",
+  "revenue": "It sells mitapivat to patients with rare anemias, mostly in the US, and is seeking approval in sickle cell disease.",
+  "segments": "Mitapivat · Rare blood disorder pipeline"
+ },
+ {
+  "ticker": "ONON",
+  "company": "On Holding",
+  "sector": "Consumer · Footwear",
+  "hq": "Zurich, Switzerland",
+  "about": "A Swiss sportswear brand best known for its cushioned running shoes.",
+  "revenue": "It sells shoes, clothing and accessories through retailers and through its own stores and website. Shoes bring in nearly all of its sales.",
+  "segments": "Shoes · Apparel · Accessories"
+ },
+ {
+  "ticker": "EXPE",
+  "company": "Expedia Group",
+  "sector": "Consumer · Online travel",
+  "hq": "Seattle, Washington",
+  "about": "An online travel company that owns Expedia, Hotels.com and Vrbo.",
+  "revenue": "It earns commissions and markups on hotel, vacation-rental, flight and car bookings, sells travel technology to other businesses, and sells advertising on its sites.",
+  "segments": "Consumer brands · Business travel technology · Advertising"
+ },
+ {
+  "ticker": "CENX",
+  "company": "Century Aluminum",
+  "sector": "Materials · Aluminum",
+  "hq": "Chicago, Illinois",
+  "about": "A primary aluminum producer with smelters in the US and Iceland.",
+  "revenue": "It makes and sells aluminum, with revenue tied to the market price of the metal plus regional delivery premiums. It also has a stake in alumina production in Jamaica.",
+  "segments": "US smelters · Iceland smelter · Alumina"
+ },
+ {
+  "ticker": "HAWK",
+  "company": "HawkEye 360",
+  "sector": "Aerospace & Defense · Space data",
+  "hq": "Herndon, Virginia",
+  "about": "A space company whose satellites find and track radio signals from ships, radars and other transmitters.",
+  "revenue": "It sells radio-signal data and analysis, mainly to US and allied defense, intelligence and security agencies.",
+  "segments": "Radio-signal data · Analytics"
+ },
+ {
+  "ticker": "EXK",
+  "company": "Endeavour Silver",
+  "sector": "Materials · Silver mining",
+  "hq": "Vancouver, Canada",
+  "about": "A silver and gold miner focused on Mexico, including the Terronera mine. First Majestic agreed on December 16, 2026 to buy it.",
+  "revenue": "It mines and sells silver and gold, so its revenue moves with metal prices and how much it produces.",
+  "segments": "Silver · Gold"
+ },
+ {
+  "ticker": "HWC",
+  "company": "Hancock Whitney",
+  "sector": "Financials · Regional bank",
+  "hq": "Gulfport, Mississippi",
+  "about": "A regional bank serving the US Gulf South, including Mississippi, Louisiana, Texas, Alabama and Florida.",
+  "revenue": "It earns interest on loans above what it pays on deposits, plus fees from wealth management, cards and account services.",
+  "segments": "Commercial banking · Consumer banking · Wealth management"
  }
 ]
