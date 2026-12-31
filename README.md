@@ -234,7 +234,7 @@ python3 checkpoint.py record --status partial --note "<what is incomplete>"
 
 ### Reading the posts reliably
 
-- Harvest the timeline by scrolling and collecting `article` elements: the permalink gives the id, `time[datetime]` the timestamp. Scroll in batches of about 10 × 1.5s — a single long loop trips the 45-second CDP timeout.
+- Harvest the timeline by scrolling and collecting `article` elements: the permalink gives the id, `time[datetime]` the timestamp. **Since Dec 30, 2026 X no longer renders `time` or `[data-testid="tweetText"]`:** take the id from the first `a[href*="/status/"]` in the article, the time from the id itself (snowflake formula in section 3), and the full text with `get_page_text` on the post's own page. Scroll in batches of about 10 × 1.5s — a single long loop trips the 45-second CDP timeout.
 - The timeline truncates long posts with "Show more". **Do not click it** — the click can land on an unrelated card and navigate away. Instead open the post's own page, `/aifinancelabs/status/<id>`, and read `[data-testid="tweetText"]`.
 - `document.title` on a post page holds the opening ~250 characters of the post. That is the cheapest way to triage many posts at once: batch navigate + read title, and only open the full text for the ones that mention trades.
 - Returning lots of post text in one Chrome `javascript_tool` result can trip an output filter ("BLOCKED: Cookie/query string data"), usually on the Autopilot links. Return ids and dates in bulk, then pull text post by post.

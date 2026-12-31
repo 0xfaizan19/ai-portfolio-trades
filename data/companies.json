@@ -1663,5 +1663,68 @@
   "about": "A regional bank serving the US Gulf South, including Mississippi, Louisiana, Texas, Alabama and Florida.",
   "revenue": "It earns interest on loans above what it pays on deposits, plus fees from wealth management, cards and account services.",
   "segments": "Commercial banking · Consumer banking · Wealth management"
+ },
+ {
+  "ticker": "STRL",
+  "company": "Sterling Infrastructure",
+  "sector": "Industrials · Infrastructure construction",
+  "hq": "The Woodlands, Texas",
+  "about": "A construction company that prepares sites and builds infrastructure for data centers, factories, highways and housing.",
+  "revenue": "It is paid by project: large site-development and electrical jobs for data centers and manufacturers, highway and bridge contracts, and concrete foundations for homebuilders.",
+  "segments": "E-Infrastructure · Transportation · Building solutions"
+ },
+ {
+  "ticker": "COGT",
+  "company": "Cogent Biosciences",
+  "sector": "Health care · Biotech",
+  "hq": "Waltham, Massachusetts",
+  "about": "A biotech focused on diseases driven by KIT gene mutations. Its main drug, bezuclastinib, targets systemic mastocytosis and gastrointestinal stromal tumors (GIST).",
+  "revenue": "It earns money by selling its approved drug, with further growth depending on additional uses and its pipeline.",
+  "segments": "Bezuclastinib · Targeted-therapy pipeline"
+ },
+ {
+  "ticker": "NUVB",
+  "company": "Nuvation Bio",
+  "sector": "Health care · Biotech",
+  "hq": "New York, New York",
+  "about": "A cancer-drug company whose main product is Ibtrozi (taletrectinib), a pill for ROS1-positive lung cancer.",
+  "revenue": "It sells Ibtrozi in the US and earns partner payments and royalties elsewhere, while funding trials of other cancer drugs.",
+  "segments": "Ibtrozi · Cancer drug pipeline"
+ },
+ {
+  "ticker": "VERA",
+  "company": "Vera Therapeutics",
+  "sector": "Health care · Biotech",
+  "hq": "Brisbane, California",
+  "about": "A biotech focused on immune-driven kidney disease. Its main drug, Trutakna (atacicept), treats IgA nephropathy.",
+  "revenue": "It earns money by selling Trutakna, with an FDA decision on full approval due in May 2027.",
+  "segments": "Trutakna · Kidney disease pipeline"
+ },
+ {
+  "ticker": "STX",
+  "company": "Seagate Technology",
+  "sector": "Technology · Data storage",
+  "hq": "Singapore / Fremont, California",
+  "about": "One of the largest makers of hard disk drives, used mostly in cloud data centers.",
+  "revenue": "It sells high-capacity drives to cloud companies and server makers, plus drives and storage systems for businesses and consumers.",
+  "segments": "Data center hard drives · Edge and consumer storage · Systems"
+ },
+ {
+  "ticker": "MRX",
+  "company": "Marex Group",
+  "sector": "Financials · Brokerage and clearing",
+  "hq": "London, United Kingdom",
+  "about": "A financial services firm that connects clients to energy, commodity and financial markets.",
+  "revenue": "It earns commissions and fees for clearing and executing trades, spreads from market making, and interest on client balances.",
+  "segments": "Clearing · Agency and execution · Market making · Hedging and investment solutions"
+ },
+ {
+  "ticker": "GRAB",
+  "company": "Grab Holdings",
+  "sector": "Technology · Ride-hailing and delivery",
+  "hq": "Singapore",
+  "about": "Southeast Asia's leading app for rides, food delivery and digital payments.",
+  "revenue": "It takes a commission on rides and deliveries, sells advertising to merchants, and earns fees and interest from payments and lending.",
+  "segments": "Deliveries · Mobility · Financial services"
  }
 ]
